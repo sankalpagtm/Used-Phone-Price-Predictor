@@ -73,6 +73,13 @@ streamlit run app.py
 
 This project uses Linear Regression to estimate smartphone resale prices.
 
+
+## Live Demo
+
+Try the application here:
+
+[Used Phone Price Predictor](https://used-phone-price-predictor.streamlit.app/)
+
 ## Disclaimer
 
 This is an educational machine learning project. Predictions are estimates and may not reflect actual market prices.
