@@ -80,6 +80,14 @@ Try the application here:
 
 [Used Phone Price Predictor](https://used-phone-price-predictor.streamlit.app/)
 
+## Application Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Prediction Result
+![Prediction](screenshots/prediction.png)
+
 ## Disclaimer
 
 This is an educational machine learning project. Predictions are estimates and may not reflect actual market prices.
